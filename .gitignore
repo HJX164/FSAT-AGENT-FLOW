@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Database / local files
+*.db
+*.sqlite3
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Chroma / vector db local files
+chroma/
+chromadb/
+vector_store/
+
+# Redis / local runtime
+dump.rdb
+
+# Uploads
+uploads/
